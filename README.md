@@ -4,8 +4,8 @@ Soluciones en **Python 3** a dos ejercicios clásicos de HackerRank sobre árbol
 
 | Archivo | Ejercicio | Qué hace |
 |---|---|---|
-| `solution.py` | Binary Search Tree: Insertion | Inserta valores en un BST y muestra el recorrido **preorden** para verificar el resultado |
-| `solution_1.py` | Tree: Postorder Traversal | Construye un BST con los valores dados e imprime el recorrido **postorden** |
+| `BST_solution.py` | Binary Search Tree: Insertion | Inserta valores en un BST y muestra el recorrido **preorden** para verificar el resultado |
+| `PostOrdersolution.py` | Tree: Postorder Traversal | Construye un BST con los valores dados e imprime el recorrido **postorden** |
 
 ---
 
@@ -58,7 +58,7 @@ python solution_1.py < entrada.txt
 
 ---
 
-## Ejercicio 1: Inserción en un BST (`solution.py`)
+## Ejercicio 1: Inserción en un BST (`BST_solution.py`)
 
 ### Enunciado
 
@@ -117,7 +117,7 @@ Resultado esperado:
 
 ---
 
-## Ejercicio 2: Recorrido postorden (`solution_1.py`)
+## Ejercicio 2: Recorrido postorden (`PostOrder_solution_1.py`)
 
 ### Enunciado
 
